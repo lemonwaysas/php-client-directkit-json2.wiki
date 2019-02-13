@@ -1,7 +1,7 @@
 
 ```php
    /**
-     * This function will Get the HTML content of the payment page and print this content to your caller page
+     * This function will Get the HTML content of the "card form" and print this content to your caller page
      *
      * @param string    $moneyInToken
      * @param string    $cssUrl
