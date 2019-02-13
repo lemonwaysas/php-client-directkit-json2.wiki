@@ -31,7 +31,7 @@
                     echo($server_output);
                     break;
                 default:
-                    throw new LwException("An error has occured for HTTP code $returnCode", $returnCode);
+                    throw new Exception("An error has occured for HTTP code $returnCode", $returnCode);
                     break;
             }
         }
